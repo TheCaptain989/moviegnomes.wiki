@@ -1,5 +1,15 @@
 # FAQ
-* [Exactly what are 'Movie Gnomes'?](./#exactly-what-are-movie-gnomes)
+* [Exactly what are 'Movie Gnomes'?](./FAQ#exactly-what-are-movie-gnomes)
+* [Do I have to use VMware?](./FAQ#do-i-have-to-use-vmware)
+* [Do I have to use Debian?](./FAQ#do-i-have-to-use-debian)
+* [Do I have to use Kodi?](./FAQ#do-i-have-to-use-kodi)
+* [Do I have to have a SQL database?](./FAQ#do-i-have-to-have-a-sql-database)
+* [Do I have to use *(blank)* service?](./FAQ#do-i-have-to-use-blank-service)
+* [Okay, I installed it.  Now what?](./FAQ#okay-i-installed-it--now-what)
+* [I'm overwhelmed. This is too much!](./FAQ#im-overwhelmed-this-is-too-much)
+* [The Debian ISO is outdated. How do I download a new one?](./FAQ#the-debian-iso-is-outdated-how-do-i-download-a-new-one)
+* [I don't like the way *(blank)* is configured.](./FAQ#i-dont-like-the-way-blank-is-configured)
+* [What this is NOT!](./FAQ#what-this-is-not)
 
 ### Exactly what are 'Movie Gnomes'?
 This is a customized Debian 10.3 Linux that includes Docker containers for several popular community
@@ -46,6 +56,9 @@ It's not that bad, really.  You'll get it in no time.  Everything has been desig
 configuration decisions have been made for you.
 
 Start small by visiting your [Radarr portal](http://moviegnomes:7878/) and try adding a movie.
+
+### The Debian ISO is outdated. How do I download a new one?
+The current install uses the [Debian 10.3 CD](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.3.0-amd64-netinst.iso).
 
 ### I don't like the way *(blank)* is configured.
 After initial install, this setup is yours. Change it, mold it, extend it.  Add new containers!
