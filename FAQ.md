@@ -45,7 +45,7 @@ If you have an existing media library, you should visit your Radarr, Sonarr, and
 **Be prepared for some change**, as renaming and reorganizing is almost certainly required.  If your library doesn't import, make sure to read the various [Setup Guide](https://github.com/Radarr/Radarr/wiki/Setup-Guide#folder-structure-and-root-folders
 "Radarr Setup Guide - Folder Structure and Root Folders") wikis for each media management tool.
 
-The most important thing is that each movie needs to be in its own folder, like:
+The most important thing is that each movie needs to be in its own folder, like:  
 `movies\Gone Girl (2014)\Gone Girl (2014).mkv`  
 There are scripts out there that can make this structure for you if you have everything in one big folder.
 
