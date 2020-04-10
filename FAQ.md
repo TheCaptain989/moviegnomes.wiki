@@ -1,0 +1,52 @@
+# FAQ
+### Exactly what are 'Movie Gnomes'?
+This is a customized Debian 10.3 Linux that includes Docker containers for several popular community
+media library tools. The Linux OS is configured to be self-maintaining.  It should require no regular manual maintenance.
+
+The Docker containers are downloaded at installation time to ensure the latest versions. They are configured with inter-linking APIs and in a way that makes things easy to maintain, and they are self-updating.
+
+The ZIP archive contains a VMware template configured with the minimum recommended resources to run the OS and all containers and the boot CD image (e.g. .ISO).
+
+>**NOTE:** No "black level" changes were made to anything.  No source code was installed in Debian, only packages from known repositories are downloaded and installed.  The containers themselves are left untouched.  There is some database editing, but it was coded in such as way as to try to be as compatible and future proof as possible.  Even the latest version of a badly needed Kodi add-on is downloaded live.
+
+### Do I have to use VMware?
+No. The ISO should mount and boot in any virtualization hypervisor environment.
+
+### Do I have to use Debian?
+Not necessarily.  If you prefer another Linux distro, feel free to download the preseeds and script files and customize your own installation CD.  Though untested, I expect Ubuntu should work with very few script changes.  Other distros may require extensive script editing.
+
+>**NOTE:** You never have to touch Linux to use Movie Gnomes. It just serves as the substrate upon which everything runs.
+
+### Do I have to use Kodi?
+No! If you have something else, simply don't install the Kodi container and add a configuration on the *Connect* tab in Radarr, Sonarr, and Lidarr for another connection of your choice, like Plex, for example.
+
+### Do I have to have a SQL database?
+No. However, if you use Kodi in a multi-device environment (e.g. on multiple Amazon Fire sticks) you really *really* should consider it. A MariaDB installation has been included as an optional component and can be selected during install.  
+If you are not going to use a SQL database at all, do not install the kodi-headless container. It's only
+purpose in life is to update that database.
+
+### Do I have to use *(blank)* service?
+Not at all. Are you subscribed to another news service? Add it and remove Newshosting. Have three other indexers? Add them.
+
+### Okay, I installed it.  Now what?
+If you have an existing media library, you should visit your Radarr, Sonarr, and Lidarr portals and bulk import your libraries.
+**Be prepared for some change**, as renaming and reorganizing is almost certainly required.  If your library doesn't import, make sure to read the various [Setup Guide](https://github.com/Radarr/Radarr/wiki/Setup-Guide#folder-structure-and-root-folders
+"Radarr Setup Guide - Folder Structure and Root Folders") wikis for each media management tool.
+
+The most important thing is that each movie needs to be in its own folder, like:
+`movies\Gone Girl (2014)\Gone Girl (2014).mkv`  
+There are scripts out there that can make this structure for you if you have everything in one big folder.
+
+If you are starting a new library, start adding movies or TV shows!
+
+### I'm overwhelmed. This is too much!
+It's not that bad, really.  You'll get it in no time.  Everything has been designed to be self-maintaining and most of the
+configuration decisions have been made for you.
+
+Start small by visiting your [Radarr portal](http://moviegnomes:7878/) and try adding a movie.
+
+### I don't like the way *(blank)* is configured.
+After initial install, this setup is yours. Change it, mold it, extend it.  Add new containers!
+
+### What this is NOT!
+'Movie Gnomes' does not contain any copyrighted material nor is it a media library. By itself it provides no access to any media.
