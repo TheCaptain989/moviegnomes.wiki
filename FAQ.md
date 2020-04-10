@@ -1,4 +1,6 @@
 # FAQ
+* [Exactly what are 'Movie Gnomes'?](./#exactly-what-are-movie-gnomes)
+
 ### Exactly what are 'Movie Gnomes'?
 This is a customized Debian 10.3 Linux that includes Docker containers for several popular community
 media library tools. The Linux OS is configured to be self-maintaining.  It should require no regular manual maintenance.
