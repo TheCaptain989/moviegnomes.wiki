@@ -1,4 +1,3 @@
-# FAQ
 * [Exactly what are 'Movie Gnomes'?](./FAQ#exactly-what-are-movie-gnomes)
 * [Do I have to use VMware?](./FAQ#do-i-have-to-use-vmware)
 * [Do I have to use Debian?](./FAQ#do-i-have-to-use-debian)
