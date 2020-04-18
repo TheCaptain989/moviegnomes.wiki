@@ -23,26 +23,26 @@ Under the `videos` share, your movies are expected to be ina directory named `mo
 ### c) A [Newshosting](https://www.newshosting.com/) account *(SABnzbd)*
 Newshosting is the recommended and tested Usenet service.  You need a paid account with a login and password.  Other Usenet services may be used, but are not supported by the installer.
 
-### d. An [NZBgeek](https://nzbgeek.info/) account *(Radarr, Sonarr, & Lidarr)*
+### d) An [NZBgeek](https://nzbgeek.info/) account *(Radarr, Sonarr, & Lidarr)*
 NZBGeek is the recommended and tested NZB indexer.  You need a paid account with a login and password.  Other indexer services may be used, but are not supported by the installer.
 
-### e. A [GingaDADDY](https://www.gingadaddy.com/) account *(Sonarr)*
+### e) A [GingaDADDY](https://www.gingadaddy.com/) account *(Sonarr)*
 GingaDADDY is also an NZB indexer, but is only used to find TV shows.  You need an account with a login and password.
 
-### f. An [IMDB](https://www.imdb.com/) account *(Radarr)*
+### f) An [IMDB](https://www.imdb.com/) account *(Radarr)*
 IMDB is used to add any movies from your Watchlist to your media library.  You need the ID to your watchlist.  This can 
 be derived from the URL in your browser address bar when viewing your Watchlist.  
 #### Example
 If the full URL is `https://www.imdb.com/user/ur0123456/watchlist?ref_=nv_usr_wl_all_0`  
 Then the Watchlist ID is `ur0123456`
 
-### g. A [Subscene](https://subscene.com/) account *(Bazarr)*
+### g) A [Subscene](https://subscene.com/) account *(Bazarr)*
 Subscene is used to download missing subtitles to your movie and TV shows. You need an account with a login and password.
 
-### h. An [Opensubtitles](https://www.opensubtitles.org/) account *(Bazarr)*
+### h) An [Opensubtitles](https://www.opensubtitles.org/) account *(Bazarr)*
 Opensubtitles is also used to download missing subtitles to your movie and TV shows. You need an account with a login and password.
 
-### i. A [shared Kodi database](https://kodi.wiki/view/MySQL/Setting_up_Kodi) *(Kodi)*
+### i) A [shared Kodi database](https://kodi.wiki/view/MySQL/Setting_up_Kodi) *(Kodi)*
 A SQL database is used by Kodi to store your media information once and share it among multiple Kodi installations (i.e. multiple Amazon FireSticks, NVidia Sheilds, etc.).  If you don't already have a database, you can install the MariaDB component to serve this function.  If you are a Kodi user already, you *want* a shared database.
 >**NOTE:** If you use another library manager, such as Plex, it may be connected to the MovieGnomes components.  This must be configured after installation.
 
