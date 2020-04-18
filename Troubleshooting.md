@@ -29,6 +29,12 @@ Correct these and then execute a `mount -a` from the command line.
 
 Sometimes this can also be a permissions issue on the share host.  Check your NAS or Windows host configuration and ensure that the user named in the `/root/.smbcredentials` file had read/write access to both shares listed in the `/etc/fstab` file (videos and music).
 
+### Movie Library Won't Import
+If Radarr has access to your library and the mounts are working properly, you likely need to re-organize your file structure.  Radarr only understand and expect one video file *per subdirectory*.
+The [Radarr wiki](https://github.com/Radarr/Radarr/wiki/Setup-Guide#folder-structure-and-root-folders "Folder Structure and Root Folders") has details on this.
+
+See the [FAQ](./FAQ#do-i-really-need-to-reorganize-my-movies) for an explanation.
+
 ## Order of Component Installation
 Knowing the order that each component installs and configures can be important to troubleshooting.  Below is the order for MovieGnomes:
 1. The Gnome desktop and SSH server (during the Debian preseed stage)
