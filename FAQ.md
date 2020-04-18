@@ -5,7 +5,7 @@
 * [Do I have to have a SQL database?](./FAQ#do-i-have-to-have-a-sql-database)
 * [Do I have to use *(blank)* service?](./FAQ#do-i-have-to-use-blank-service)
 * [Okay, I installed it.  Now what?](./FAQ#okay-i-installed-it--now-what)
-* [I'm overwhelmed. This is too much!](./FAQ#im-overwhelmed-this-is-too-much)
+* [Docker on Linux on VMware on Windows. Are you *crazy*?](./FAQ#docker-on-linux-on-vmware-on-windows-are-you-crazy)
 * [The Debian ISO is outdated. How do I download a new one?](./FAQ#the-debian-iso-is-outdated-how-do-i-download-a-new-one)
 * [I don't like the way *(blank)* is configured.](./FAQ#i-dont-like-the-way-blank-is-configured)
 * [What this is NOT!](./FAQ#what-this-is-not)
@@ -50,14 +50,11 @@ There are scripts out there that can make this structure for you if you have eve
 
 If you are starting a new library, start adding movies or TV shows!
 
-### I'm overwhelmed. This is too much!
-It's not that bad, really.  You'll get it in no time.  Everything has been designed to be self-maintaining and most of the
-configuration decisions have been made for you.
-
-Start small by visiting your [Radarr portal](http://moviegnomes:7878/) and try adding a movie.
+### Docker on Linux on VMware on Windows. Are you *crazy*?
+This project evolved from what I had originally built for myself using Docker containers running directly on a NAS. Through discussions with friends, it became apparent that this was simply not an option for everyone. Could they install directly on their Windows machines? Of course, but there are gaps in Radarr etc. (for my needs) that I previously filled by customizing Linux Docker containers with custom scripts.  To use these scripts you need Docker on Linux, period.  How do you run Linux on Windows?  VMware Player.
 
 ### The Debian ISO is outdated. How do I download a new one?
-The current install uses the [Debian 10.3 CD](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.3.0-amd64-netinst.iso).
+The current install uses the [Debian 10.3 CD](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-10.3.0-amd64-netinst.iso). If you want to run another version (10.4 for example), simply edit the factory ISO by copying everything under the [`ISO changes`](https://github.com/TheCaptain989/moviegnomes/tree/master/ISO%20changes) folder to the root of the ISO, directories and all.
 
 ### I don't like the way *(blank)* is configured.
 After initial install, this setup is yours. Change it, mold it, extend it.  Add new containers!
