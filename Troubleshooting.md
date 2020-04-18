@@ -27,7 +27,7 @@ This is most often due to a typo during installation.  You may need to edit the 
 `/root/.smbcredentials`  
 Correct these and then execute a `mount -a` from the command line.
 
-Sometimes this can also be a permissions issue on the share host.  Check your NAS or Windows host configuration and ensure that the user named in the `/root/.smbcredentials` file had read/write access to both shares listed int he `/etc/fstab` file (videos and music).
+Sometimes this can also be a permissions issue on the share host.  Check your NAS or Windows host configuration and ensure that the user named in the `/root/.smbcredentials` file had read/write access to both shares listed in the `/etc/fstab` file (videos and music).
 
 ## Order of Component Installation
 Knowing the order that each component installs and configures can be important to troubleshooting.  Below is the order for MovieGnomes:
