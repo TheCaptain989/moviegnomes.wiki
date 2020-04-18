@@ -91,6 +91,7 @@ The following components are included with MovieGnomes and may be chosen during 
 
 More information about SQL can be found in the [FAQ](../FAQ#do-i-have-to-have-a-sql-database).
 
+
 ### Docker Containers
 The above components (except for MariaDB) are delivered via Docker containers. Docker was chosen because this makes the installation simple, each component is easily upgradeable, and the configurations portable. The specific containers included here are:
 - [linuxserver/sabnzbd](https://hub.docker.com/r/linuxserver/sabnzbd)
