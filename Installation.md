@@ -89,7 +89,7 @@ The following components are included with MovieGnomes and may be chosen during 
 - [MariaDB](https://mariadb.org/) - SQL database used by Kodi. You may also use an existing database.
 >**NOTE:** The version of Kodi included here is a "headless" install.  This means that it is not designed to connect to a  television or receiver and actually play any media, which is normally Kodi's main purpose. It is here only to update your media database. If you don't have or don't want a shared media database, Kodi is unnecessary.
 
-More information about SQL can be found in the [FAQ](../FAQ#do-i-have-to-have-a-sql-database).
+More information about SQL can be found in the [FAQ](./FAQ#do-i-have-to-have-a-sql-database).
 
 
 ### Docker Containers
@@ -105,11 +105,11 @@ The above components (except for MariaDB) are delivered via Docker containers. D
 The total installation takes about 7-10 minutes to complete on a fast internet connection. Connections slower than 10Mbps may take much longer.  After you see the graphical Gnome screen, wait an additional 5 minutes for the Docker container installations to complete.
 >**NOTE:** The installation time is strongly dependent upon the speed of your internet connection.  The installation is a Debian CD with minimal components required to boot and connect to the Internet, where all additional components are downloaded from. This ensures up-to-date components and keeps the installation media size to a minimum.  
 #### Order of Installation
-See the [Troubleshooting](../Troubleshooting "Troubleshooting wiki") section for details about the order the components are installed in.
+See the [Troubleshooting](./Troubleshooting "Troubleshooting wiki") section for details about the order the components are installed in.
 
 ## 7. Accessing The Portals
 After installation, visit the portals to see if everything successfully completed. Click on each link below in turn and make sure the portal loads and that no errors are displayed.  
->**NOTE:** See the [Troubleshooting](../Troubleshooting "Troubleshooting wiki") section if you are unable to access some or all portals.
+>**NOTE:** See the [Troubleshooting](./Troubleshooting "Troubleshooting wiki") section if you are unable to access some or all portals.
 
 *Primary portals:*
 Tool | Access URL | Description
@@ -127,7 +127,7 @@ Kodi-headless | http://moviegnomes:8085/ | *Media manager*
 Webmin | https://moviegnomes:10000/ \**Requires a [login](./Installation#default-webmin-login)* | *OS management*
 
 ### Validating the Installation
-There are a lot of connections setup during installation, any one of which may have failed. It is therefore strongly recommended that each of these be tested, as detailed in the [Validating the Install](../Validating-the-Install "Validating the Install wiki") section.
+There are a lot of connections setup during installation, any one of which may have failed. It is therefore strongly recommended that each of these be tested, as detailed in the [Validating the Install](./Validating-the-Install "Validating the Install wiki") section.
 
 ### Default Webmin login
 Below are the Linux users created during installation.  
