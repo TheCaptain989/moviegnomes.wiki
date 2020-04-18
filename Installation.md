@@ -91,7 +91,6 @@ The following components are included with MovieGnomes and may be chosen during 
 
 More information about SQL can be found in the [FAQ](./FAQ#do-i-have-to-have-a-sql-database).
 
-
 ### Docker Containers
 The above components (except for MariaDB) are delivered via Docker containers. Docker was chosen because this makes the installation simple, each component is easily upgradeable, and the configurations portable. The specific containers included here are:
 - [linuxserver/sabnzbd](https://hub.docker.com/r/linuxserver/sabnzbd)
@@ -100,6 +99,12 @@ The above components (except for MariaDB) are delivered via Docker containers. D
 - [linuxserver/bazarr](https://hub.docker.com/r/linuxserver/bazarr)
 - [thecaptain989/lidarr](https://hub.docker.com/r/thecaptain989/lidarr) - Includes my [flac2mp3.sh](https://github.com/TheCaptain989/lidarr-flac2mp3) script
 - [linuxserver/kodi-headless](https://hub.docker.com/r/linuxserver/kodi-headless)
+
+### Installation Notes
+#### File Share Paths
+When entering your file shares into the installation dialogues, be sure to use Linux path format.  
+For example, if your videos share is `\\my_nas\videos\`  
+You would type the following into the video library path prompt: `smb://my_nas/videos/`
 
 ## 6. Wait
 The total installation takes about 7-10 minutes to complete on a fast internet connection. Connections slower than 10Mbps may take much longer.  After you see the graphical Gnome screen, wait an additional 5 minutes for the Docker container installations to complete.
