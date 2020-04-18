@@ -107,7 +107,7 @@ The total installation takes about 7-10 minutes to complete on a fast internet c
 See the [Troubleshooting](../Troubleshooting "Troubleshooting wiki") section for details about the order the components are installed in.
 
 ## 7. Accessing The Portals
-After installation, visit each of the portal and make sure everything successfully completed. Click on each link below in turn an make sure it loads and that no errors are displayed.  
+After installation, visit the portals to see if everything successfully completed. Click on each link below in turn and make sure the portal loads and that no errors are displayed.  
 >**NOTE:** See the [Troubleshooting](../Troubleshooting "Troubleshooting wiki") section if you are unable to access some or all portals.
 
 *Primary portals:*
