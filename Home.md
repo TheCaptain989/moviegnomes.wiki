@@ -4,4 +4,4 @@ This Wiki should guide you through all aspects of installing, configuring, and u
 * [Installation](./Installation)
 
 ## Help
-* [FAQ](../FAQ)
+* [FAQ](./FAQ)
