@@ -15,7 +15,7 @@ You must create two Windows (aka CIFS or SMB) file shares on your NAS or host ma
   - (1) for movies and TV shows (ex: `\\my_nas\videos\`)
   - (1) for music (ex: `\\my_nas\music\`)
 
-Under the `videos` share, your movies are expected to be ina directory named `movies` (e.g. `\\my_nas\videos\movies\`) and TV episodes are expected to be in a directory named `tv` (e.g `\\my_nas\videos\tv\`).
+Under the `videos` share, your movies are expected to be in a directory named `movies` (e.g. `\\my_nas\videos\movies\`) and TV episodes are expected to be in a directory named `tv` (e.g `\\my_nas\videos\tv\`).
 >**NOTE:** Having TV shows and movies in two separate share locations is possible, but is not supported by the installer. Manual configuration after install is necessary.
 
 >**NOTE:** See [Microsoft's support pages](https://support.microsoft.com/en-us/help/4092694/windows-10-file-sharing-over-a-network "File sharing over a network in Windows 10") for details on sharing files from your host Windows machine.
