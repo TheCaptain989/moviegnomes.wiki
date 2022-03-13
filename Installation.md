@@ -7,7 +7,7 @@ during installation will determine which are necessary.  The component(s) that r
 
 ### a) A Host machine *(all components)*
 A place to run the VMware machine is mandatory.  This would most often be a Windows PC, but the VM can easily be run on another operating system. Setting up a server OS as a host is beyond the scope of this document.
->NOTE: The term "_host_" used throughout this Wiki refers to the primary machine that is running the VMware Workstation Player application.
+>NOTE: The term "_host_" used throughout this Wiki refers to the primary machine that is running the VMware Workstation Player application.  
 
 ### b) Media library locations *(all components)*
 This is the most important requirement.  As the entire point of the 'Gnomes is to manage your media, you first need a place to store that media (movies, TV, and music).  If you already have a NAS (e.g. [QNAP](https://www.qnap.com/ "QNAP homepage"), [Synology](https://www.synology.com/ "Synology homepage"), [Drobo](https://www.drobo.com/ "Drobo homepage"), etc.), that is ideal.  However, you can also use your host computer.  
@@ -77,6 +77,8 @@ The provided virtual machine is configured with the following resources:
 After a 5 second countdown, the graphical automated Debian ISO should boot and you should be presented with the screen below. Follow the on-screen instructions from this point to complete the installation. More details are below, and there is some duplication with the on-screen instructions.
 >**NOTE:** This is a fully featured Debian installation CD.  There are multiple installation options, including text based, manual, expert, and visually impaired installation options.  If you press a key in the first 5 seconds you may choose one of these other options.  
 >If the Debian installation fails for any reason, you may need to choose the manual or text based installation.
+
+![moviegnomes_install](https://user-images.githubusercontent.com/11523885/158080615-631e070a-dab4-42f9-a035-212e6b986842.png)
 
 ### Components
 The following components are included with MovieGnomes and may be chosen during install.  The default components are marked with an asterisk (\*)
